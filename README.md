@@ -1,4 +1,4 @@
-# Telegram Bot Starter With Java Servlet
+# Telegram Bot Starter With Java Servlets
 
 This Project is a small Java web application that implements a Telegram bot using a servlet-based webhook handler. It was created with NetBeans and uses Ant to build a WAR file suitable for deployment to a Java EE servlet container (for example GlassFish, Tomcat, or any Servlet 3.x compatible server).
 
