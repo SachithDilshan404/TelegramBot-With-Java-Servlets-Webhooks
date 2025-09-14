@@ -1,6 +1,6 @@
-# TCloud — Telegram Bot (Java Servlet)
+# Telegram Bot Starter With Java Servlet
 
-TCloud is a small Java web application that implements a Telegram bot using a servlet-based webhook handler. It was created with NetBeans and uses Ant to build a WAR file suitable for deployment to a Java EE servlet container (for example GlassFish, Tomcat, or any Servlet 3.x compatible server).
+This Project is a small Java web application that implements a Telegram bot using a servlet-based webhook handler. It was created with NetBeans and uses Ant to build a WAR file suitable for deployment to a Java EE servlet container (for example GlassFish, Tomcat, or any Servlet 3.x compatible server).
 
 This README documents the project layout, how to configure the bot, build and deploy the application, and recommended production considerations.
 
@@ -51,7 +51,7 @@ Command-line (Ant) build
 ant clean build
 ```
 
-This produces `dist/TCloud.war` which can be deployed to any Servlet container.
+This produces `dist/project.war` which can be deployed to any Servlet container.
 
 Run `WebhookSetup` to register the webhook (once the app is deployed and reachable):
 
